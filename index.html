@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827">
+<meta name="description" content="An experimental chess engine that learns from games you play.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>Chess Learner</title>
+</head>
+<body>
+<main class="app">
+<header>
+  <div><div class="eyebrow">REINFORCEMENT LEARNING EXPERIMENT</div><h1>Chess Learner</h1><p>Teach a chess engine through play.</p></div>
+  <div class="stats"><div><b id="games">0</b><span>games learned</span></div><div><b id="samples">0</b><span>positions learned</span></div></div>
+</header>
+<section class="game">
+  <div class="boardhead"><span id="turn">White to move</span><span id="result">New game</span></div>
+  <div id="board" class="board" aria-label="Chess board"></div>
+  <div class="actions">
+    <button id="undo" class="secondary">Undo</button>
+    <button id="new" class="primary">New game</button>
+  </div>
+</section>
+<section class="panel">
+  <h2>Play settings</h2>
+  <label for="engineColor">Engine plays as</label>
+  <select id="engineColor"><option value="black">Black (you play White)</option><option value="white">White (you play Black)</option></select>
+  <p class="muted">The model begins with random weights. It chooses among legal moves using its own learned policy; it does not use Stockfish.</p>
+</section>
+<section class="panel">
+  <h2>What the engine currently prefers</h2>
+  <ol id="ranking"><li>Waiting for an engine move.</li></ol>
+  <p class="muted" id="evaluation">Its preferences are not yet meaningful.</p>
+</section>
+<section class="panel">
+  <h2>Learning history</h2>
+  <p id="learning" class="muted">Finish a game to train from its result.</p>
+  <div class="actions"><button id="reset" class="danger">Reset learned model</button></div>
+  <p class="muted tiny">Model weights and statistics are stored on this device in this browser. Clearing site data will erase them.</p>
+</section>
+<footer>Designed for mobile · Works offline after first load · Experimental AI</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chess.js@1.4.0/dist/chess.umd.min.js"></script>
+<script src="app.js"></script>
+</body></html>

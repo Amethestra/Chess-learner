@@ -1,0 +1,18 @@
+{
+  "name": "Chess Learner",
+  "short_name": "Chess Learner",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101722",
+  "theme_color": "#111827",
+  "description": "A chess engine that learns from games you play.",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
