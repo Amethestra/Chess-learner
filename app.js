@@ -1,6 +1,6 @@
 
 /* Small on-device policy learner. Chess rules are provided by chess.js. */
-const { Chess } = window.ChessJS || window;
+import { Chess } from "https://cdn.jsdelivr.net/npm/chess.js@1.4.0/+esm";
 
 const GLYPH = {
   wk:"♔", wq:"♕", wr:"♖", wb:"♗", wn:"♘", wp:"♙",
